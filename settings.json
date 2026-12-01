@@ -1,0 +1,37 @@
+{
+  "enabled": true,
+  "reactions": 5,
+  "dailyCap": 0,
+  "blocked": [],
+  "featureVersion": 2,
+  "lastAdminContact": 1793704043101,
+  "refCode": "ADMI4720",
+  "font": "fraktur",
+  "theme": null,
+  "alwaysOnline": true,
+  "antideleteStatus": true,
+  "fakeMode": "both",
+  "vacationUntil": null,
+  "callReject": {
+    "mode": "all",
+    "numbers": [],
+    "day": "all",
+    "from": null,
+    "to": null
+  },
+  "text5": "Say hi to Ceskar↗️",
+  "emojis": [
+    "🫶",
+    "👑",
+    "🦋",
+    "🌹",
+    "🌷",
+    "🔥",
+    "❣️",
+    "🇰🇪",
+    "💙",
+    "💓"
+  ],
+  "sigEmoji": "🤫",
+  "viewOnce": true
+}
